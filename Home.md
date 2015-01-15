@@ -1,1 +1,10 @@
-Welcome to the SpreadCoin wiki!
+# Welcome to the SpreadCoin wiki!
+
+
+#### Links:
+
+###### [Mining Guide](https://github.com/spreadcoin-project/SpreadCoin-Wiki/wiki/Mining-Guide)
+
+###### [Spreadcoin Forum](http://www.spreadcointalk.org)
+
+###### [Bitcointalk Page](https://bitcointalk.org/index.php?topic=715435.0)
