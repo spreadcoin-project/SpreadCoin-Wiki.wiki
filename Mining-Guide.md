@@ -4,7 +4,7 @@
 
 **Step 1:** Make sure you have downloaded the Spreadcoin client and the miner that suits your graphics card. (AMD or Nvidia) You can find all of these download links below.
 
-#### **Client Download (version 0.9.15.2, released December 24, 2014)**
+#### **Client Download (version 0.9.15.4, released January 24, 2015)**
 [Windows wallet (32-bit)](http://spreadcoin.net/files/SpreadCoin32.7z)
 
 [Windows wallet (64-bit)](http://spreadcoin.net/files/SpreadCoin64.7z)
