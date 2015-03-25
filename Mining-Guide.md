@@ -5,15 +5,15 @@
 **Step 1:** Make sure you have downloaded the Spreadcoin client and the miner that suits your graphics card. (AMD or Nvidia) You can find all of these download links below.
 
 #### **Client Download (version 0.9.15.4, released January 24, 2015)**
-[Windows wallet (32-bit)](http://spreadcoin.net/files/SpreadCoin32.7z)
+[Windows wallet (32-bit) - being restored](http://spreadcoin.us/files/SpreadCoin32.7z)
 
-[Windows wallet (64-bit)](http://spreadcoin.net/files/SpreadCoin64.7z)
+[Windows wallet (64-bit)](http://spreadcoin.us/files/SpreadCoin64.7z)
 
-[Linux wallet (32-bit)](http://spreadcoin.net/files/spreadcoin32.tar.xz)
+[Linux wallet (32-bit) - being restored](http://spreadcoin.us/files/spreadcoin32.tar.xz)
 
-[Linux wallet (64-bit)](http://spreadcoin.net/files/spreadcoin64.tar.xz)
+[Linux wallet (64-bit) - being restored](http://spreadcoin.us/files/spreadcoin64.tar.xz)
 
-[Mac OS X wallet](http://spreadcoin.net/files/SpreadCoin-Qt.dmg)
+[Mac OS X wallet  - being restored](http://spreadcoin.us/files/SpreadCoin-Qt.dmg)
 
 [Source code](https://github.com/spreadcoin-project/spreadcoin)
 
