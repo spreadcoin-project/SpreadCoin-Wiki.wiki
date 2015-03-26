@@ -7,7 +7,7 @@
 #### **Client Download (version 0.9.15.4, released January 24, 2015)**
 [Windows wallet (32-bit) - being restored](http://spreadcoin.us/files/SpreadCoin32.7z)
 
-[Windows wallet (64-bit)](http://spreadcoin.us/files/SpreadCoin64.7z)
+[Windows wallet (64-bit) - available](http://spreadcoin.us/files/SpreadCoin64.7z)
 
 [Linux wallet (32-bit) - being restored](http://spreadcoin.us/files/spreadcoin32.tar.xz)
 
